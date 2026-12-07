@@ -1,5 +1,5 @@
 {
-  "name": "env-doctor",
+  "name": "@reneturcios/env-doctor",
   "version": "1.0.0",
   "description": "Audit .env files against .env.example and your code: missing vars, leaked public secrets, vars used but never defined. Zero dependencies, works with Claude Code, Cursor and any JS/TS repo.",
   "license": "MIT",
@@ -45,5 +45,8 @@
     "@types/node": "^20",
     "tsx": "^4",
     "typescript": "^5"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }

@@ -5,7 +5,7 @@
 Zero dependencies. One command. Works in any JavaScript or TypeScript repo, and plays well with Claude Code, Cursor, Codex and CI.
 
 ```bash
-npx -y env-doctor
+npx -y @reneturcios/env-doctor
 ```
 
 ## What it catches
@@ -20,13 +20,13 @@ npx -y env-doctor
 
 ```bash
 # audit the current directory
-npx -y env-doctor
+npx -y @reneturcios/env-doctor
 
 # audit another project, machine-readable output for agents and CI
-npx -y env-doctor ./my-app --json
+npx -y @reneturcios/env-doctor ./my-app --json
 
 # fail on warnings too
-npx -y env-doctor --strict
+npx -y @reneturcios/env-doctor --strict
 ```
 
 Example output:
@@ -48,9 +48,9 @@ gitleaks scans history for secret-shaped strings. env-doctor answers a different
 
 ## Part of a suite
 
-- [mcp-token-audit](https://www.npmjs.com/package/mcp-token-audit) — audit the context-token cost of your MCP server tools.
-- [agent-rules-lint](https://www.npmjs.com/package/agent-rules-lint) — lint AGENTS.md / CLAUDE.md / .cursorrules for stale paths and bloat.
-- [llms-txt-gen](https://www.npmjs.com/package/llms-txt-gen) — generate llms.txt and AGENTS.md from your README.
+- [mcp-token-audit](https://www.npmjs.com/package/@reneturcios/mcp-token-audit) — audit the context-token cost of your MCP server tools.
+- [agent-rules-lint](https://www.npmjs.com/package/@reneturcios/agent-rules-lint) — lint AGENTS.md / CLAUDE.md / .cursorrules for stale paths and bloat.
+- [llms-txt-gen](https://www.npmjs.com/package/@reneturcios/llms-txt-gen) — generate llms.txt and AGENTS.md from your README.
 
 ## License
 
