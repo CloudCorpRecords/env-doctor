@@ -1,0 +1,49 @@
+{
+  "name": "env-doctor",
+  "version": "1.0.0",
+  "description": "Audit .env files against .env.example and your code: missing vars, leaked public secrets, vars used but never defined. Zero dependencies, works with Claude Code, Cursor and any JS/TS repo.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "env-doctor": "dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CloudCorpRecords/env-doctor.git"
+  },
+  "homepage": "https://github.com/CloudCorpRecords/env-doctor#readme",
+  "bugs": {
+    "url": "https://github.com/CloudCorpRecords/env-doctor/issues"
+  },
+  "keywords": [
+    "env",
+    "dotenv",
+    "env-example",
+    "secrets",
+    "security",
+    "cli",
+    "developer-tools",
+    "claude-code",
+    "cursor",
+    "mcp",
+    "config",
+    "audit",
+    "lint"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "tsx --test test/*.test.ts",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "tsx": "^4",
+    "typescript": "^5"
+  }
+}
